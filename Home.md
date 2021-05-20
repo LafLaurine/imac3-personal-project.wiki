@@ -1,4 +1,4 @@
-##Welcome to the imac3-personal-project wiki!
+## Welcome to the imac3-personal-project wiki!
 
 You will find on the following pages instructions to build and use my project
 
